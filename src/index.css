@@ -1,0 +1,9 @@
+
+body { margin:0; background:#111; color:white; font-family:Arial; }
+.header { background:#0b2a4a; padding:10px; display:flex; align-items:center; }
+.header input { margin-left:10px; width:60%; padding:6px; }
+.movie-container { padding:20px; }
+.links { margin-top:20px; }
+.link-item { padding:10px 0; border-bottom:1px solid #333; }
+.poster-row { display:flex; gap:20px; overflow-x:auto; margin-top:20px; }
+.poster-row img { width:140px; border-radius:4px; }
